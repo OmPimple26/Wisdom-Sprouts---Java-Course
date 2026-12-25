@@ -1,0 +1,2 @@
+101,Om Pimple,IT,35000.0
+102,Anushka,HR,35000.0
