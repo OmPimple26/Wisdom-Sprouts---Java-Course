@@ -10,6 +10,7 @@
       <sourceFolder url="file://$MODULE_DIR$/Projects" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Projects/EmpMgmSysUsingFileHandling" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Projects/EmployeeManagementSystem" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/MySQL" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
